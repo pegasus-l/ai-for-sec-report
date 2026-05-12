@@ -1,0 +1,52 @@
+{
+  "dimensions": [
+    {
+      "id": "reasoning",
+      "name": "推理与规划",
+      "en": "Reasoning & Planning",
+      "sub_categories": ["规划与意图", "推理模式", "反思与纠正"]
+    },
+    {
+      "id": "memory",
+      "name": "记忆与上下文管理",
+      "en": "Memory & Context",
+      "sub_categories": ["短期记忆", "长期记忆", "情景记忆"]
+    },
+    {
+      "id": "tool_use",
+      "name": "工具调用",
+      "en": "Tool Use & Integration",
+      "sub_categories": ["工具集成总线", "工具选择与执行", "工具编排"]
+    },
+    {
+      "id": "skill",
+      "name": "技能管理",
+      "en": "Skill Management",
+      "sub_categories": ["技能库构建", "技能检索与选择", "技能优化与策展"]
+    },
+    {
+      "id": "evolution",
+      "name": "自进化",
+      "en": "Self-Evolution",
+      "sub_categories": ["框架级进化", "Prompt自动优化", "经验蒸馏与沉淀", "能力内化"]
+    },
+    {
+      "id": "multi_agent",
+      "name": "多Agent协作",
+      "en": "Multi-Agent",
+      "sub_categories": ["调度与执行", "知识共享", "对抗与共识"]
+    },
+    {
+      "id": "verification",
+      "name": "验证与评估",
+      "en": "Verification & Eval",
+      "sub_categories": ["自验证", "对抗式验证", "形式化验证", "可观测性"]
+    },
+    {
+      "id": "security",
+      "name": "AI for Sec",
+      "en": "AI for Security",
+      "sub_categories": ["渗透测试", "智能Fuzzing", "代码审计", "Exploit生成", "二进制分析"]
+    }
+  ]
+}

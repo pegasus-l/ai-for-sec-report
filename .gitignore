@@ -1,0 +1,7 @@
+.env
+output/raw/
+output/reports/
+candidates/
+__pycache__/
+*.pyc
+state.json
